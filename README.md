@@ -282,16 +282,4 @@ This repository is a competition/demo MVP, not a production-ready customer-data 
 - The vision/OCR pipeline can be uncertain. Ask for human review when image quality is poor or the customer disputes the result.
 - Rate limits, CSRF protection, secure cookies, password reset, backups, monitoring and privacy disclosures are not yet implemented.
 
-## 13. Suggested next improvements
-
-1. Add real customer/admin authentication and tenant isolation.
-2. Add a proper semantic vector retrieval backend (Chroma + local Sentence Transformers embeddings) alongside SQLite FTS5.
-3. Add invoice field extraction with Pydantic validation and customer confirmation.
-4. Add a real human-agent inbox with conversation claiming/assignment.
-5. Replace the conservative feedback promotion rule with a validated contextual-bandit/ML route optimiser, constrained by a hard quality/safety policy.
-6. Replace the keyword smoke benchmark with human-labelled ground truth and a repeatable evaluation harness.
-7. Add model health checks, per-model concurrency limits, timeout/cancellation and response streaming.
-
----
-
 **TRS remains the priority:** every feature in the TMS demo exists to make adaptive inference observable and useful, not to distract from the required routing, confidence, escalation, resource tracking and baseline comparison.
