@@ -10,6 +10,17 @@ NeuroRoute does not simply answer chats. It analyses each request, builds a boun
 
 ## 1. What is implemented
 
+### UI Samples:
+#### HomePage
+<img width="1872" height="978" alt="image" src="https://github.com/user-attachments/assets/a81f633b-ce9a-404e-9e19-a58d068a6dbf" />
+
+#### Customer Orders
+<img width="1896" height="992" alt="image" src="https://github.com/user-attachments/assets/04ef9679-d201-41b3-a60d-f6ef794ab78f" />
+
+#### Documents Database
+<img width="1886" height="977" alt="image" src="https://github.com/user-attachments/assets/4386dffc-93e1-4089-a725-d3e66822c58a" />
+
+
 ### Customer experience
 - Chat interface with conversation state.
 - Upload PDF, DOCX, TXT, CSV, PNG, JPG, WEBP and audio attachments (WAV/MP3/M4A/OGG/WEBM). Audio transcription is optional via local faster-whisper.
