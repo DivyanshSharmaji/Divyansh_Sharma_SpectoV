@@ -1,0 +1,2 @@
+# Optional CPU speech-to-text support. Install only if audio uploads are needed.
+faster-whisper>=1.1,<2

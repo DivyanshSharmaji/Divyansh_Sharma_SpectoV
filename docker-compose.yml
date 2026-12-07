@@ -1,0 +1,22 @@
+services:
+  api:
+    build: ./backend
+    ports: ["8000:8000"]
+    environment:
+      OLLAMA_BASE_URL: http://host.docker.internal:11434
+      DATABASE_PATH: /app/data/neuro_route.db
+      UPLOAD_DIR: /app/data/uploads
+    volumes:
+      - ./backend/data:/app/data
+    extra_hosts:
+      - "host.docker.internal:host-gateway"
+  web:
+    image: node:22-alpine
+    working_dir: /web
+    command: sh -c "npm install && npm run dev -- --host 0.0.0.0"
+    ports: ["5173:5173"]
+    environment:
+      VITE_API_PROXY: http://api:8000
+    volumes:
+      - ./frontend:/web
+    depends_on: [api]

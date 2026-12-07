@@ -1,0 +1,9 @@
+[
+  "tests/test_routing.py::test_audio_attachment_selects_transcription",
+  "tests/test_routing.py::test_chunk_text_overlap",
+  "tests/test_routing.py::test_damage_image_request_adds_vision_and_human_approval",
+  "tests/test_routing.py::test_fixed_pipeline_uses_large_model_for_greeting",
+  "tests/test_routing.py::test_order_request_adds_order_tool",
+  "tests/test_routing.py::test_policy_query_uses_retrieval_and_verification",
+  "tests/test_routing.py::test_simple_request_uses_small_model"
+]
